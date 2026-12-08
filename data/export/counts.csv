@@ -1081,3 +1081,14 @@ run_date,source,dimension,value,count
 2026-12-07,studerendeonline,sector,Rådgivning & Konsulentservice,45
 2026-12-07,studerendeonline,sector,"Stat, Politik & Samfund",59
 2026-12-07,studerendeonline,total,all,300
+2026-12-08,studerendeonline,sector,Advokat & Revision,15
+2026-12-08,studerendeonline,sector,"Finans, Forsikring & Pension",13
+2026-12-08,studerendeonline,sector,Forskning & Uddannelse,37
+2026-12-08,studerendeonline,sector,Handel & Service,16
+2026-12-08,studerendeonline,sector,IT & Tele,27
+2026-12-08,studerendeonline,sector,Kommuner,24
+2026-12-08,studerendeonline,sector,"Medicinal, Biotek & Kemi",17
+2026-12-08,studerendeonline,sector,"Regioner, Sundhed- & Socialvæsen",21
+2026-12-08,studerendeonline,sector,Rådgivning & Konsulentservice,45
+2026-12-08,studerendeonline,sector,"Stat, Politik & Samfund",61
+2026-12-08,studerendeonline,total,all,324
