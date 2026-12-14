@@ -1147,3 +1147,14 @@ run_date,source,dimension,value,count
 2026-12-13,studerendeonline,sector,Rådgivning & Konsulentservice,50
 2026-12-13,studerendeonline,sector,"Stat, Politik & Samfund",78
 2026-12-13,studerendeonline,total,all,348
+2026-12-14,studerendeonline,sector,Advokat & Revision,18
+2026-12-14,studerendeonline,sector,Forskning & Uddannelse,24
+2026-12-14,studerendeonline,sector,Handel & Service,16
+2026-12-14,studerendeonline,sector,IT & Tele,31
+2026-12-14,studerendeonline,sector,Kommuner,24
+2026-12-14,studerendeonline,sector,"Kultur, Medier & Underholdning",11
+2026-12-14,studerendeonline,sector,"Medicinal, Biotek & Kemi",21
+2026-12-14,studerendeonline,sector,"Regioner, Sundhed- & Socialvæsen",22
+2026-12-14,studerendeonline,sector,Rådgivning & Konsulentservice,50
+2026-12-14,studerendeonline,sector,"Stat, Politik & Samfund",75
+2026-12-14,studerendeonline,total,all,341
