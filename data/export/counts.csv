@@ -1224,3 +1224,14 @@ run_date,source,dimension,value,count
 2026-12-20,studerendeonline,sector,Rådgivning & Konsulentservice,50
 2026-12-20,studerendeonline,sector,"Stat, Politik & Samfund",103
 2026-12-20,studerendeonline,total,all,411
+2026-12-21,studerendeonline,sector,"Finans, Forsikring & Pension",20
+2026-12-21,studerendeonline,sector,Forskning & Uddannelse,33
+2026-12-21,studerendeonline,sector,Handel & Service,16
+2026-12-21,studerendeonline,sector,IT & Tele,27
+2026-12-21,studerendeonline,sector,Kommuner,39
+2026-12-21,studerendeonline,sector,"Kultur, Medier & Underholdning",15
+2026-12-21,studerendeonline,sector,"Medicinal, Biotek & Kemi",27
+2026-12-21,studerendeonline,sector,"Regioner, Sundhed- & Socialvæsen",20
+2026-12-21,studerendeonline,sector,Rådgivning & Konsulentservice,50
+2026-12-21,studerendeonline,sector,"Stat, Politik & Samfund",97
+2026-12-21,studerendeonline,total,all,401
