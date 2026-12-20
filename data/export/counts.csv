@@ -1213,3 +1213,14 @@ run_date,source,dimension,value,count
 2026-12-19,studerendeonline,sector,Rådgivning & Konsulentservice,50
 2026-12-19,studerendeonline,sector,"Stat, Politik & Samfund",102
 2026-12-19,studerendeonline,total,all,410
+2026-12-20,studerendeonline,sector,"Finans, Forsikring & Pension",20
+2026-12-20,studerendeonline,sector,Forskning & Uddannelse,33
+2026-12-20,studerendeonline,sector,Handel & Service,17
+2026-12-20,studerendeonline,sector,IT & Tele,27
+2026-12-20,studerendeonline,sector,Kommuner,41
+2026-12-20,studerendeonline,sector,"Kultur, Medier & Underholdning",15
+2026-12-20,studerendeonline,sector,"Medicinal, Biotek & Kemi",28
+2026-12-20,studerendeonline,sector,"Regioner, Sundhed- & Socialvæsen",20
+2026-12-20,studerendeonline,sector,Rådgivning & Konsulentservice,50
+2026-12-20,studerendeonline,sector,"Stat, Politik & Samfund",103
+2026-12-20,studerendeonline,total,all,411
