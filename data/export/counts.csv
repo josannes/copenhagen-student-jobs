@@ -1323,3 +1323,14 @@ run_date,source,dimension,value,count
 2026-12-31,studerendeonline,sector,Rådgivning & Konsulentservice,47
 2026-12-31,studerendeonline,sector,"Stat, Politik & Samfund",109
 2026-12-31,studerendeonline,total,all,433
+2027-01-01,studerendeonline,sector,Advokat & Revision,14
+2027-01-01,studerendeonline,sector,"Finans, Forsikring & Pension",24
+2027-01-01,studerendeonline,sector,Forskning & Uddannelse,38
+2027-01-01,studerendeonline,sector,IT & Tele,24
+2027-01-01,studerendeonline,sector,Kommuner,48
+2027-01-01,studerendeonline,sector,"Kultur, Medier & Underholdning",17
+2027-01-01,studerendeonline,sector,"Medicinal, Biotek & Kemi",30
+2027-01-01,studerendeonline,sector,"Regioner, Sundhed- & Socialvæsen",20
+2027-01-01,studerendeonline,sector,Rådgivning & Konsulentservice,47
+2027-01-01,studerendeonline,sector,"Stat, Politik & Samfund",106
+2027-01-01,studerendeonline,total,all,422
